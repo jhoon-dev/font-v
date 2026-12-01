@@ -998,7 +998,7 @@ class SettingsPanel extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'FONT V / 2.0.0',
+              'FONT V / 2.0.1',
               style: TextStyle(
                 fontSize: 12,
                 letterSpacing: 1.2,
