@@ -1,10 +1,13 @@
 # Font V
 
+[한국어](README.ko.md) · English
+
 Developed by **jhoon-dev**.
 
 - [GitHub Issues](https://github.com/jhoon-dev/font-v/issues)
-- [Privacy policy](https://jhoon-dev.github.io/font-v/privacy/)
+- [Privacy policy](https://jhoon-dev.github.io/font-v/privacy/#english)
 - [MIT License](LICENSE)
+- [Deployment guide](docs/DEPLOYMENT.md) · [배포 안내](docs/DEPLOYMENT.ko.md)
 
 A new chapter for the original Font V: a system font explorer for iOS, Android, Windows and macOS, built with Flutter. Font browsing and previews work offline; mobile catalog ads use the internet.
 
@@ -25,7 +28,7 @@ Browse real device fonts grouped into collapsible families, jump through the cat
 - Windows 10 1809+ (x64): MSIX distribution only; desktop C++ tooling required
 - macOS 10.15+: native desktop target and development DMG packaging; Xcode required
 - Browser target: explicitly labeled UI demo, not a system font catalog
-- English and Korean UI: follows the device language by default, with a saved override in Settings
+- English and Korean UI. Font V uses the first supported language in the device's preferences and falls back to English. A choice made in Settings takes precedence and is saved.
 - AdMob native ads between every eight font families; manual release workflows select `test` (default) or Font V's `live` ad units
 
 ```sh

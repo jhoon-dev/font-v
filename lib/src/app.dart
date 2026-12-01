@@ -54,10 +54,16 @@ class _FontVAppState extends State<FontVApp> {
         AppLocalizations.delegate,
         ...GlobalMaterialLocalizations.delegates,
       ],
-      localeListResolutionCallback: (locales, _) =>
-          locales?.firstOrNull?.languageCode == 'ko'
-          ? const Locale('ko')
-          : const Locale('en'),
+      localeListResolutionCallback: (preferredLocales, supportedLocales) {
+        for (final preferred in preferredLocales ?? const <Locale>[]) {
+          for (final supported in supportedLocales) {
+            if (preferred.languageCode == supported.languageCode) {
+              return supported;
+            }
+          }
+        }
+        return const Locale('en');
+      },
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
@@ -929,7 +935,9 @@ class SettingsPanel extends StatelessWidget {
         trailing: const Icon(Icons.open_in_new, size: 18),
         onTap: () => _openPage(
           context,
-          Uri.https('jhoon-dev.github.io', '/font-v/privacy/'),
+          Uri.https('jhoon-dev.github.io', '/font-v/privacy/').replace(
+            fragment: context.l10n.localeName == 'en' ? 'english' : null,
+          ),
         ),
       ),
       ListTile(

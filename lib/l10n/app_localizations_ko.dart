@@ -40,7 +40,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get languageDescription =>
-      '기기 언어를 따르거나 영어·한국어를 직접 선택하세요. 그 외 언어는 영어로 표시합니다.';
+      '기기의 언어 순서에서 영어와 한국어 중 먼저 나오는 언어를 사용합니다. 둘 다 없으면 영어로 표시하며, 여기에서 언어를 직접 고를 수도 있습니다.';
 
   @override
   String get chooseFont => '서체를 골라보세요.';

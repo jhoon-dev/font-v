@@ -161,7 +161,7 @@ abstract class AppLocalizations {
   /// No description provided for @languageDescription.
   ///
   /// In en, this message translates to:
-  /// **'Follow your device language, or choose English or Korean. Other languages use English.'**
+  /// **'Use the first supported language in your device settings, or choose English or Korean here. English is the fallback.'**
   String get languageDescription;
 
   /// No description provided for @chooseFont.

@@ -1,5 +1,7 @@
 # Font V 실기기 심사 영상 안내
 
+한국어 · [English](recording-guide.en.md)
+
 준비일: 2026-11-09 (한국 시간). Apple ID `6831850547`, Bundle ID `app.toolmoa.fontv`.
 
 ## 확인된 Apple 요청
@@ -47,6 +49,6 @@ Apple은 지원하는 각 기기 플랫폼에서 QA를 요구했지만 **iPhone�
 
 영상은 실제 실물 기기의 원본 화면 기록이어야 한다. 현재 개발 환경에는 연결된 iPhone/iPad 녹화 기능이 없어 사용자 촬영이 필요하다. Windows 화면이나 시뮬레이터 영상으로 대신하지 않는다.
 
-영상과 실제 QA 결과를 받은 뒤 `ios-review-notes.txt`의 `[PENDING]`을 채운다. App Review Information의 Notes에 여섯 항목을 모두 넣고, 지원되는 첨부 방식 또는 심사자가 로그인·접근 승인 없이 볼 수 있는 영상 링크를 제공한다. 실제 재생을 확인하고 제출 빌드를 11로 맞춘 뒤 다시 제출한다. 미완료 초안이나 실기기 테스트를 했다는 허위 진술을 제출하지 않는다.
+영상과 실제 QA 결과를 받은 뒤 [한국어 심사 메모](ios-review-notes.ko.txt) 또는 [영어 심사 메모](ios-review-notes.txt)의 `[PENDING]`을 채운다. App Review Information의 Notes에 여섯 항목을 모두 넣고, 지원되는 첨부 방식 또는 심사자가 로그인·접근 승인 없이 볼 수 있는 영상 링크를 제공한다. 실제 재생을 확인하고 제출 빌드를 11로 맞춘 뒤 다시 제출한다. 미완료 초안이나 실기기 테스트를 했다는 허위 진술을 제출하지 않는다.
 
 근거: [Font V 심사 메시지](https://appstoreconnect.apple.com/apps/6831850547/distribution/reviewsubmissions/details/f4046e23-f7e4-4946-8612-9a5a8444409e), [Apple 심사 정보 안내](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/), [iPhone·iPad 화면 기록](https://support.apple.com/ko-kr/102653).

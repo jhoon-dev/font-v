@@ -41,7 +41,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get languageDescription =>
-      'Follow your device language, or choose English or Korean. Other languages use English.';
+      'Use the first supported language in your device settings, or choose English or Korean here. English is the fallback.';
 
   @override
   String get chooseFont => 'Pick a typeface.';

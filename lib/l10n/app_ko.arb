@@ -10,7 +10,7 @@
   "settings": "설정",
   "language": "언어",
   "systemLanguage": "시스템 설정",
-  "languageDescription": "기기 언어를 따르거나 영어·한국어를 직접 선택하세요. 그 외 언어는 영어로 표시합니다.",
+  "languageDescription": "기기의 언어 순서에서 영어와 한국어 중 먼저 나오는 언어를 사용합니다. 둘 다 없으면 영어로 표시하며, 여기에서 언어를 직접 고를 수도 있습니다.",
   "chooseFont": "서체를 골라보세요.",
   "chooseFontSubtitle": "크기와 색을 바꾸며 글자의 표정을 살펴보세요.",
   "catalogKicker": "글자를 더 가까이",
