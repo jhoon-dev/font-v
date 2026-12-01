@@ -47,7 +47,7 @@ class _FontVAppState extends State<FontVApp> {
   Widget build(BuildContext context) => ListenableBuilder(
     listenable: Listenable.merge([widget.controller, _ads]),
     builder: (context, _) => MaterialApp(
-      title: 'Font V · ToolMoa',
+      title: 'Font V',
       locale: widget.controller.language.locale,
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: const [
@@ -793,12 +793,9 @@ class SettingsPanel extends StatelessWidget {
   const SettingsPanel({super.key, required this.controller, required this.ads});
   final FontController controller;
   final AdsController ads;
-  Future<void> _openPage(BuildContext context, String path) async {
+  Future<void> _openPage(BuildContext context, Uri url) async {
     try {
-      if (await launchUrl(
-        Uri.https('toolmoa.app', path),
-        mode: LaunchMode.externalApplication,
-      )) {
+      if (await launchUrl(url, mode: LaunchMode.externalApplication)) {
         return;
       }
     } catch (_) {
@@ -930,14 +927,30 @@ class SettingsPanel extends StatelessWidget {
         leading: const Icon(Icons.policy_outlined),
         title: Text(context.l10n.privacyPolicy),
         trailing: const Icon(Icons.open_in_new, size: 18),
-        onTap: () => _openPage(context, '/apps/fontv/privacy/'),
+        onTap: () => _openPage(
+          context,
+          Uri.https('jhoon-dev.github.io', '/font-v/privacy/'),
+        ),
       ),
       ListTile(
         contentPadding: EdgeInsets.zero,
         leading: const Icon(Icons.help_outline),
         title: Text(context.l10n.appSupport),
         trailing: const Icon(Icons.open_in_new, size: 18),
-        onTap: () => _openPage(context, '/apps/fontv/support/'),
+        onTap: () => _openPage(
+          context,
+          Uri.https('github.com', '/jhoon-dev/font-v/issues'),
+        ),
+      ),
+      ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.description_outlined),
+        title: const Text('MIT License'),
+        trailing: const Icon(Icons.open_in_new, size: 18),
+        onTap: () => _openPage(
+          context,
+          Uri.https('jhoon-dev.github.io', '/font-v/license.txt'),
+        ),
       ),
       if (ads.privacyOptionsRequired)
         ListTile(
@@ -976,32 +989,18 @@ class SettingsPanel extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              children: [
-                const Expanded(
-                  child: Text(
-                    'ToolMoa',
-                    style: TextStyle(
-                      fontSize: 24,
-                      fontWeight: FontWeight.w700,
-                      letterSpacing: -.9,
-                    ),
-                  ),
-                ),
-                Text(
-                  'FONT V / 2.0.0',
-                  style: TextStyle(
-                    fontSize: 12,
-                    letterSpacing: 1.2,
-                    color: controller.skin.color,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-              ],
+            Text(
+              'FONT V / 2.0.0',
+              style: TextStyle(
+                fontSize: 12,
+                letterSpacing: 1.2,
+                color: controller.skin.color,
+                fontWeight: FontWeight.w600,
+              ),
             ),
             const SizedBox(height: 12),
             Text(
-              'Developed by jhoon-dev',
+              context.l10n.developerCredit,
               style: TextStyle(fontSize: 12, height: 1.5, color: _muted),
             ),
           ],

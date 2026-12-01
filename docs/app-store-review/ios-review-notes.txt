@@ -24,7 +24,7 @@ e) Import font file opens the system picker for a user-owned TTF/OTF and copies 
 f) Settings provides theme/language, privacy policy and help. Reopening the app restores local preferences, favorites, collections and imported files.
 
 4. External services, tools and user content
-Core features use Flutter and native UIKit/Core Text APIs on-device. SharedPreferences stores preferences; file_selector/native document pickers and share_plus handle file/share flows. No developer backend, authentication, payment or AI service is required. Google AdMob supplies catalog ads; UMP handles applicable consent/privacy choices. Ad availability does not block font features. ToolMoa hosts help/privacy pages. Files/share providers are user-selected.
+Core features use Flutter and native UIKit/Core Text APIs on-device. SharedPreferences stores preferences; file_selector/native document pickers and share_plus handle file/share flows. No developer backend, authentication, payment or AI service is required. Google AdMob supplies catalog ads; UMP handles applicable consent/privacy choices. Ad availability does not block font features. GitHub Pages hosts the privacy policy at https://jhoon-dev.github.io/font-v/privacy/. Support is available at https://github.com/jhoon-dev/font-v/issues. Files/share providers are user-selected.
 Sample text, collections and imported fonts remain local. There is no public posting, feed, messaging or account creation; reporting/blocking/account-deletion flows are not applicable.
 
 5. Regional differences

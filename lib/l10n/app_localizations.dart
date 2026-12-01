@@ -107,8 +107,14 @@ abstract class AppLocalizations {
   /// No description provided for @appSupport.
   ///
   /// In en, this message translates to:
-  /// **'Help and support'**
+  /// **'Support on GitHub Issues'**
   String get appSupport;
+
+  /// No description provided for @developerCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Developer: jhoon-dev'**
+  String get developerCredit;
 
   /// No description provided for @openLinkError.
   ///

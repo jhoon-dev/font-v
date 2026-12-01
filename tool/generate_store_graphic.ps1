@@ -23,7 +23,7 @@ $graphics.FillPath([Drawing.Brushes]::White, $logo)
 $subtitle = [Drawing.Font]::new('Segoe UI', 30, [Drawing.FontStyle]::Regular, [Drawing.GraphicsUnit]::Pixel)
 $credit = [Drawing.Font]::new('Segoe UI', 20, [Drawing.FontStyle]::Regular, [Drawing.GraphicsUnit]::Pixel)
 $graphics.DrawString('Explore your system fonts.', $subtitle, [Drawing.Brushes]::White, [Drawing.RectangleF]::new(80, 285, 864, 60), $center)
-$graphics.DrawString('ToolMoa · jhoon-dev', $credit, [Drawing.Brushes]::White, [Drawing.RectangleF]::new(80, 397, 864, 40), $center)
+$graphics.DrawString('jhoon-dev', $credit, [Drawing.Brushes]::White, [Drawing.RectangleF]::new(80, 397, 864, 40), $center)
 $canvas.Save($outputPath, [Drawing.Imaging.ImageFormat]::Png)
 $credit.Dispose(); $subtitle.Dispose(); $matrix.Dispose(); $logo.Dispose(); $family.Dispose(); $center.Dispose(); $graphics.Dispose(); $canvas.Dispose()
 Write-Output $outputPath

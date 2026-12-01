@@ -1,5 +1,7 @@
 name: font_v
-description: "Font V by ToolMoa. An offline font explorer developed by jhoon-dev."
+description: "Font V is an offline font explorer developed by jhoon-dev."
+repository: https://github.com/jhoon-dev/font-v
+issue_tracker: https://github.com/jhoon-dev/font-v/issues
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -105,7 +107,7 @@ flutter:
 # supplied from Partner Center when preparing a Store submission.
 msix_config:
   display_name: Font V
-  publisher_display_name: ToolMoa
+  publisher_display_name: jhoon-dev
   identity_name: app.toolmoa.fontv
   publisher: CN=ToolMoa
   logo_path: windows/runner/resources/msix_logo.png

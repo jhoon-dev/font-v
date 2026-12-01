@@ -2,9 +2,9 @@
 
 ## 앱 표기
 
-모든 플랫폼의 메인 화면 좌상단에는 **Font V**만 표시한다. 하나의 텍스트 스타일로 같은 서체·굵기·크기·테마 색상을 적용하며, 헤더에는 ToolMoa를 표시하지 않는다.
+모든 플랫폼의 메인 화면 좌상단에는 **Font V**를 표시한다. 하나의 텍스트 스타일로 같은 서체·굵기·크기·테마 색상을 적용한다.
 
-설정 화면에는 **ToolMoa**와 **Developed by jhoon-dev**를 구분해 표시한다. 별도 역할 라벨이나 이전 개발자명·도메인은 노출하지 않는다. iOS·Android 앱 ID는 모두 **`app.toolmoa.fontv`**이고, 기존 앱 업데이트가 아닌 새 앱 등록으로 배포한다.
+설정 화면에는 개발자 **jhoon-dev**, GitHub Issues 문의, 개인정보처리방침과 MIT 라이선스를 표시한다. iOS·Android 스토어 등록에 사용한 앱 ID는 **`app.toolmoa.fontv`**다.
 
 ## 제품 범위
 
@@ -123,7 +123,9 @@ GitHub의 `Android internal bundle` 수동 워크플로는 `android-internal` �
 
 서명 워크플로의 `ads_mode=test`는 공식 테스트 광고, `ads_mode=live`는 Font V 전용 실광고 단위를 사용한다. `USE_TEST_ADS`의 소스 기본값은 안전하게 `true`이며 출시 플래그는 iOS IPA와 Android AAB·검증 APK에 동일하게 전달한다. 실광고 단위를 사용해도 공개 스토어 연결·app-ads.txt 인증·AdMob 검토가 끝나기 전에는 게재가 제한될 수 있다.
 
-정책·지원·앱 소개 페이지의 소스는 `site/apps/fontv/`에 있고 https://toolmoa.app/apps/fontv/ 아래에 게시한다. 판매자 파일 `site/app-ads.txt`는 https://toolmoa.app/app-ads.txt 에 게시한다. 기존 ToolMoa 사이트나 다른 앱의 페이지를 교체하지 않는다. 스토어의 개발자 웹사이트는 같은 도메인을 사용해야 Google이 루트 판매자 파일을 찾을 수 있다.
+GitHub Pages는 `gh-pages` 브랜치의 루트를 게시한다. 앱 소개와 개인정보처리방침을 수정하면 `site/apps/fontv/`의 파일을 브랜치 루트에 반영하고, 저장소의 `LICENSE`를 `license.txt`로 복사한다. [Font V 안내 페이지](https://jhoon-dev.github.io/font-v/)
+
+광고 판매자 파일 `site/app-ads.txt`는 스토어에 등록된 개발자 도메인의 루트에서 제공한다. [현재 판매자 파일](https://toolmoa.app/app-ads.txt)
 
 ## 소스 보관
 

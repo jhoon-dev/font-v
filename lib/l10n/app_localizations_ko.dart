@@ -12,7 +12,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get privacyPolicy => '개인정보처리방침';
 
   @override
-  String get appSupport => '도움말 및 문의';
+  String get appSupport => 'GitHub 이슈로 문의';
+
+  @override
+  String get developerCredit => '개발자: jhoon-dev';
 
   @override
   String get openLinkError => '페이지를 열지 못했습니다. 잠시 후 다시 시도해 주세요.';

@@ -1,10 +1,14 @@
 # Font V
 
-**ToolMoa** · Developed by **jhoon-dev**.
+Developed by **jhoon-dev**.
+
+- [GitHub Issues](https://github.com/jhoon-dev/font-v/issues)
+- [Privacy policy](https://jhoon-dev.github.io/font-v/privacy/)
+- [MIT License](LICENSE)
 
 A new chapter for the original Font V: a system font explorer for iOS, Android, Windows and macOS, built with Flutter. Font browsing and previews work offline; mobile catalog ads use the internet.
 
-Source and CI: [jhoon-dev/fontv on GitHub](https://github.com/jhoon-dev/fontv). iOS TestFlight signing runs on GitHub's macOS runner; Android release bundles use a Linux runner. Signing credentials are held in protected Actions environments.
+Source and CI: [jhoon-dev/font-v on GitHub](https://github.com/jhoon-dev/font-v). iOS TestFlight signing runs on GitHub's macOS runner; Android release bundles use a Linux runner. Signing credentials are held in protected Actions environments.
 
 Browse real device fonts grouped into collapsible families, jump through the catalog using the right-hand letter index, search families and styles, preview your own text, adjust size and RGB/HEX colors, save favorites, and choose one of the original five color themes.
 
@@ -34,10 +38,10 @@ flutter build apk --debug
 
 Desktop packaging and native checks: [Windows MSIX / macOS instructions](docs/DESKTOP.md). Windows and macOS native integration checks pass on GitHub Actions. The Windows MSIX has also been installed and exercised on Windows 11, including font import, transparent PNG saving and persistence after restart. Desktop ads are disabled.
 
-iOS and macOS `2.0.0 (15)` are available to the existing **ToolMoa Internal** TestFlight group after signed archive and Apple package validation. See [verification results](docs/VERIFICATION.md) for build provenance, Android production review, Windows submission status, and platform-specific limits.
+iOS and macOS `2.0.0 (15)` are available to the existing internal TestFlight group after signed archive and Apple package validation. See [verification results](docs/VERIFICATION.md) for build provenance, Android production review, Windows submission status, and platform-specific limits.
 
 `Font toolkit native checks` runs the real font-file import/coverage/render/export integration test on iOS and Android and captures the comparison UI. Its small renamed Noto Sans KR test fixture is licensed under SIL OFL 1.1 in `test/fixtures/OFL.txt` and is not bundled into normal app builds.
 
 See [development and release notes](docs/DEVELOPMENT.md) for architecture, native font behavior, and signing setup, and [verification results](docs/VERIFICATION.md) for completed checks and remaining work. The app is implemented from the original listing and screenshots; the original source code was not recovered.
 
-App information: [Font V](https://toolmoa.app/apps/fontv/), [privacy policy](https://toolmoa.app/apps/fontv/privacy/), and [support](https://toolmoa.app/apps/fontv/support/). Static sources are in `site/`; they deploy only to `/apps/fontv/` and the domain-root `app-ads.txt`, preserving the existing ToolMoa website.
+The [Font V website](https://jhoon-dev.github.io/font-v/) is hosted on GitHub Pages. Its static sources are in `site/apps/fontv/`.

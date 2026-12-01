@@ -13,4 +13,4 @@ Your font catalog, imported fonts, text, favorites, and settings stay on your de
 
 Requires Windows 10 version 1809 or later, x64.
 
-ToolMoa · Developed by jhoon-dev
+Developed by jhoon-dev

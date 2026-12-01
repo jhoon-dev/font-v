@@ -12,7 +12,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get privacyPolicy => 'Privacy policy';
 
   @override
-  String get appSupport => 'Help and support';
+  String get appSupport => 'Support on GitHub Issues';
+
+  @override
+  String get developerCredit => 'Developer: jhoon-dev';
 
   @override
   String get openLinkError =>

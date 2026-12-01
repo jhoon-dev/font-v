@@ -1,6 +1,7 @@
 {
   "privacyPolicy": "Privacy policy",
-  "appSupport": "Help and support",
+  "appSupport": "Support on GitHub Issues",
+  "developerCredit": "Developer: jhoon-dev",
   "openLinkError": "Could not open this page. Please try again later.",
   "settingsKicker": "MAKE IT YOURS",
   "@@locale": "en",

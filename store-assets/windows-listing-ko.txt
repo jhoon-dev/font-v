@@ -13,4 +13,4 @@ Font V는 Windows PC에 설치된 글꼴을 탐색하는 오프라인 폰트 도
 
 Windows 10 버전 1809 이상, x64가 필요합니다.
 
-ToolMoa · Developed by jhoon-dev
+개발자: jhoon-dev
